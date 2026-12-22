@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin — Golden Portraits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+
+<section class="login" id="login">
+  <form class="login-card" id="loginForm">
+    <div class="logo-mark">G</div>
+    <h1>Golden Portraits</h1>
+    <p>Studio admin</p>
+    <label>Username<input name="username" autocomplete="username" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn" type="submit">Sign in</button>
+    <p class="msg" id="loginMsg" role="alert"></p>
+  </form>
+</section>
+
+<div class="app" id="app" hidden>
+  <aside class="side">
+    <div class="brand"><div class="logo-mark">G</div><span>Golden Portraits</span></div>
+    <nav id="tabs">
+      <button data-tab="bookings" class="active">Bookings <span class="badge" id="newCount" hidden>0</span></button>
+      <button data-tab="gallery">Gallery</button>
+      <button data-tab="settings">Settings</button>
+    </nav>
+    <div class="side-foot">
+      <a href="/" target="_blank" rel="noopener">View website ↗</a>
+      <button id="logout" class="link">Sign out</button>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="stats" id="stats"></div>
+    <div id="panel"></div>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="/js/admin.js"></script>
+</body>
+</html>
